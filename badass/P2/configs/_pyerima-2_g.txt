@@ -1,0 +1,12 @@
+Node: _pyerima-2_g
+Role: Multicast VXLAN router endpoint
+Underlay interface: eth0 = 192.168.12.2/24
+Overlay bridge: br0
+VXLAN interface: vxlan10
+VNI: 10
+Multicast group: 239.1.1.1
+Host-facing interface: eth1
+Checks:
+- ip -d link show vxlan10
+- bridge fdb show
+- tcpdump -ni eth0 host 239.1.1.1 or udp port 4789

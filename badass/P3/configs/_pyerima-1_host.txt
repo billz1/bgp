@@ -1,0 +1,4 @@
+Node: _pyerima-1_host
+IP: 192.168.10.11/24 on eth0
+Connected to: _pyerima-2 eth1
+Purpose: generate local MAC learning on _pyerima-2 and test EVPN type 2 advertisement

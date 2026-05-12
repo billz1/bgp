@@ -1,0 +1,9 @@
+P3 topology wiring reference
+
+_pyerima-1 eth0  <->  _pyerima-2 eth0
+_pyerima-1 eth1  <->  _pyerima-3 eth0
+_pyerima-1 eth2  <->  _pyerima-4 eth0
+
+_pyerima-2 eth1  <->  _pyerima-1_host eth0
+_pyerima-3 eth1  <->  _pyerima-2_host eth0
+_pyerima-4 eth1  <->  _pyerima-3_host eth0

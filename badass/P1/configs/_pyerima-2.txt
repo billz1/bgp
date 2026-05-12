@@ -1,0 +1,28 @@
+Node: _pyerima-2
+
+Purpose:
+- Router container for later parts of the project
+- Uses FRR to provide routing daemons
+
+Included services:
+- zebra
+- bgpd
+- ospfd
+- isisd
+- busybox
+
+Notes:
+- No IP address is configured by default in the image
+- FRR starts at container launch
+- FRR internal hostname is set to pyerima-2 because FRR rejects hostnames
+  that begin with an underscore
+- Use vtysh to inspect routing configuration
+
+Typical runtime commands:
+ip link set eth0 up
+ip addr add 10.10.10.1/24 dev eth0
+vtysh
+show running-config
+show bgp summary
+show ip ospf
+show isis summary

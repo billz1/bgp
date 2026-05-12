@@ -1,0 +1,6 @@
+Node: _pyerima-2_host
+Role: Host attached to the second VTEP
+Interface: eth0 = 10.0.0.2/24
+Checks:
+- ping 10.0.0.1
+- arp -n

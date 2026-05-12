@@ -1,0 +1,17 @@
+Node: _pyerima-1_host
+
+Purpose:
+- Simple host container for tests in GNS3
+- Built from Alpine
+- Includes busybox and basic network tools
+
+Notes:
+- No IP address is configured by default in the image
+- The image does not force a hostname change at startup because plain Docker
+  runs may reject sethostname() without extra privileges
+- Runtime IPs can be assigned manually during GNS3 testing
+
+Typical runtime commands:
+ip link set eth0 up
+ip addr add 10.10.10.2/24 dev eth0
+ping 10.10.10.1

@@ -1,0 +1,12 @@
+Node: _pyerima-1_s
+Role: Static VXLAN router endpoint
+Underlay interface: eth0 = 192.168.12.1/24
+Overlay bridge: br0
+VXLAN interface: vxlan10
+VNI: 10
+Remote VTEP: 192.168.12.2
+Host-facing interface: eth1
+Checks:
+- ip -d link show vxlan10
+- bridge fdb show
+- tcpdump -ni eth0 udp port 4789

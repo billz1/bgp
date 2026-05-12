@@ -1,0 +1,4 @@
+Node: _pyerima-2_host
+IP: 192.168.10.12/24 on eth0
+Connected to: _pyerima-3 eth1
+Purpose: remote host reachable through VXLAN/EVPN fabric
