@@ -1,0 +1,3 @@
+#!/bin/sh
+# Make plain `ps` in the lab show all processes, closer to the subject screenshots.
+exec busybox ps "$@"

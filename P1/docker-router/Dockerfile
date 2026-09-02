@@ -19,8 +19,9 @@ COPY frr/daemons /etc/frr/daemons
 COPY frr/frr.conf /etc/frr/frr.conf
 COPY frr/vtysh.conf /etc/frr/vtysh.conf
 COPY entrypoint.sh /entrypoint.sh
+COPY ps /usr/local/bin/ps
 
-RUN chmod +x /entrypoint.sh && \
+RUN chmod +x /entrypoint.sh /usr/local/bin/ps && \
     chown frr:frr /etc/frr/frr.conf /etc/frr/vtysh.conf /etc/frr/daemons
 
 ENTRYPOINT ["/entrypoint.sh"]

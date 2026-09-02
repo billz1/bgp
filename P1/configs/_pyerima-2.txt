@@ -1,4 +1,4 @@
-Node: _pyerima-2
+Node: router_pyerima template / router_pyerima-1 instance
 
 Purpose:
 - Router container for later parts of the project

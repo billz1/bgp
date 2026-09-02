@@ -1,4 +1,4 @@
-Node: _pyerima-1_host
+Node: host_pyerima template / host_pyerima-1 instance
 
 Purpose:
 - Simple host container for tests in GNS3
